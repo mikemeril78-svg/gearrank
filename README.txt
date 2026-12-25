@@ -1,0 +1,1 @@
+GearRank V3 — importer tous les fichiers et le dossier assets à la racine du dépôt. Illustrations SVG originales stylisées, pas des photos. Prix anciens repris sans revérification, nouveaux prix sourcés au 25/12/2026. Aucun lien affilié actif.

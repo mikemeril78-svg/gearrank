@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mikemeril78-svg.github.io/gearrank/sitemap.xml
