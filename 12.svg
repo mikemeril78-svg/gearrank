@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211a39"/><stop offset="1" stop-color="#10101b"/></linearGradient><linearGradient id="a"><stop stop-color="#bd9cff"/><stop offset="1" stop-color="#e34b70"/></linearGradient></defs>
-<rect width="640" height="420" rx="28" fill="url(#g)"/><circle cx="520" cy="80" r="115" fill="#9a72e8" opacity=".12"/><path d="M40 345H600" stroke="#514568" stroke-width="2" opacity=".6"/>
-<g transform="translate(320 205)" stroke="url(#a)" stroke-width="9" fill="#211c32" stroke-linejoin="round">
-<rect x="-165" y="-105" width="330" height="210" rx="18"/><path d="M-145 -80H145V70H-145Z" fill="#121522"/><path d="M-35 115H35M0 105V140M-70 140H70" stroke-width="8"/>
-</g><text x="34" y="385" fill="#d9c9ff" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">GEARRANK • ILLUSTRATION</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="ASUS TUF Gaming VG249Q1A">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#29233e"/><stop offset="1" stop-color="#11111c"/></linearGradient><radialGradient id="glow"><stop stop-color="#8065ff" stop-opacity=".28"/><stop offset="1" stop-color="#8065ff" stop-opacity="0"/></radialGradient></defs>
+<rect width="300" height="300" rx="22" fill="url(#bg)"/><circle cx="150" cy="150" r="135" fill="url(#glow)"/>
+<path d="M20 250h260" stroke="#8d75ff" stroke-opacity=".2"/>
+<rect x="48" y="66" width="204" height="139" rx="10" fill="#171725" stroke="#b9a7ff" stroke-width="5"/><rect x="60" y="78" width="180" height="115" rx="4" fill="#30264c"/><path d="M65 177 121 125l35 25 37-48 45 45v46H65Z" fill="#8d75ff" opacity=".65"/><path d="M150 205v31m-40 8h80" stroke="#b9a7ff" stroke-width="7" stroke-linecap="round"/>
+<text x="150" y="278" text-anchor="middle" fill="#b9a7ff" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">DISPLAY</text>
+</svg>
