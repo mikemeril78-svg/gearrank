@@ -1,11 +1,12 @@
-# GearRank — version corrigée
+# GearRank — version finalisée
 
-- Introduction réécrite, plus éditoriale et moins publicitaire.
-- FAQ interactive avec trois questions/réponses pour chacune des cinq catégories.
-- 18 illustrations SVG locales dans `assets/` et une image de secours intégrée si un fichier manque.
-- Catalogue, recherche, filtres, tri et comparateur.
-- Liens vers les pages produit dédiées lorsqu'une URL directe est connue ; les liens restants peuvent mener à la page catégorie officielle, à vérifier avant publication.
-- Prix indicatifs, non vérifiés en temps réel ; aucun lien affilié actif.
+- Catalogue de 18 références, avec recherche accent-insensible, filtres par catégorie et tri.
+- Comparateur interactif : sélection de 2 à 4 produits, tableau de comparaison et suppression de sélection.
+- FAQ avec onglets et questions dépliables pour chacune des cinq catégories.
+- Mise en page responsive ordinateur/mobile et états accessibles au clavier.
+- Prix fixes retirés : ils n’étaient pas vérifiés en temps réel. Consulter les fabricants pour les tarifs actuels.
+- Liens vers les pages fabricants connues ; un produit sans URL directe est explicitement signalé au lieu d’envoyer vers une page d’accueil/catégorie.
+- Sitemap et robots.txt configurés pour le chemin GitHub Pages `/gearrank/`.
 
 ## Installation
-Remplacer `index.html`, `app.js`, `style.css`, `README.md` et le dossier `assets/` à la racine du dépôt GitHub. Ne pas placer le tout dans un sous-dossier supplémentaire.
+Remplacer les fichiers `index.html`, `app.js`, `style.css`, `README.md`, `robots.txt`, `sitemap.xml` et le dossier `assets/` à la racine du dépôt.
