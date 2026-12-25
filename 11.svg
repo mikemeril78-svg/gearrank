@@ -1,7 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="ZOWIE XL2546K">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#29233e"/><stop offset="1" stop-color="#11111c"/></linearGradient><radialGradient id="glow"><stop stop-color="#8065ff" stop-opacity=".28"/><stop offset="1" stop-color="#8065ff" stop-opacity="0"/></radialGradient></defs>
-<rect width="300" height="300" rx="22" fill="url(#bg)"/><circle cx="150" cy="150" r="135" fill="url(#glow)"/>
-<path d="M20 250h260" stroke="#8d75ff" stroke-opacity=".2"/>
-<rect x="48" y="66" width="204" height="139" rx="10" fill="#171725" stroke="#b9a7ff" stroke-width="5"/><rect x="60" y="78" width="180" height="115" rx="4" fill="#30264c"/><path d="M65 177 121 125l35 25 37-48 45 45v46H65Z" fill="#8d75ff" opacity=".65"/><path d="M150 205v31m-40 8h80" stroke="#b9a7ff" stroke-width="7" stroke-linecap="round"/>
-<text x="150" y="278" text-anchor="middle" fill="#b9a7ff" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">DISPLAY</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171923"/><stop offset="1" stop-color="#0b0d13"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ef4444" stop-opacity=".95"/><stop offset="1" stop-color="#ef4444" stop-opacity=".28"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="640" height="420" rx="28" fill="url(#bg)"/>
+<circle cx="500" cy="70" r="115" fill="#ef4444" opacity=".08"/>
+<path d="M0 335 Q180 285 340 350 T640 320 V420 H0Z" fill="#ffffff" opacity=".025"/>
+<ellipse cx="320" cy="330" rx="170" ry="22" fill="#ef4444" opacity=".18" filter="url(#shadow)"/>
+<g transform="translate(0 0)" stroke-linejoin="round" stroke-linecap="round">
+
+<rect x="130" y="75" width="380" height="235" rx="15" fill="#11151e" stroke="#778195" stroke-width="7"/>
+<rect x="146" y="91" width="348" height="203" rx="7" fill="#202a3a"/>
+<path d="M155 255 L250 165 L310 220 L390 125 L485 230 V294 H155Z" fill="#ef4444" opacity=".36"/>
+<path d="M155 270 L260 210 L330 250 L420 175 L485 225" fill="none" stroke="#ef4444" stroke-width="5"/>
+<path d="M320 310 V345 M255 350 H385" stroke="#8791a3" stroke-width="12"/>
+
+</g>
+<text x="32" y="385" fill="#f3f4f6" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1">ZOWIE XL2546K</text>
+<text x="608" y="385" text-anchor="end" fill="#ef4444" font-family="Arial,sans-serif" font-size="12" font-weight="700">GEARRANK / 11</text>
 </svg>
