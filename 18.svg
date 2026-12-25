@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220"><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#414553"/><stop offset="1" stop-color="#14151e"/></linearGradient></defs><ellipse cx="180" cy="183" rx="125" ry="15" fill="#000" opacity=".35"/><path d="M180 29 C119 29 112 90 116 127 C120 174 145 187 180 187 C218 187 242 165 244 124 C247 68 225 29 180 29Z" fill="url(#g)" stroke="hsl(346,85%,65%)" stroke-width="2"/><path d="M180 30V101 M118 101H242" stroke="#737789"/><rect x="173" y="52" width="14" height="30" rx="7" fill="hsl(346,85%,65%)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211a39"/><stop offset="1" stop-color="#10101b"/></linearGradient><linearGradient id="a"><stop stop-color="#bd9cff"/><stop offset="1" stop-color="#e34b70"/></linearGradient></defs>
+<rect width="640" height="420" rx="28" fill="url(#g)"/><circle cx="520" cy="80" r="115" fill="#9a72e8" opacity=".12"/><path d="M40 345H600" stroke="#514568" stroke-width="2" opacity=".6"/>
+<g transform="translate(320 205)" stroke="url(#a)" stroke-width="9" fill="#211c32" stroke-linejoin="round">
+<rect x="-175" y="-100" width="350" height="200" rx="22"/><path d="M-145 -70L145 70M-145 -20L95 100M-95 -100L175 20" stroke-width="5" opacity=".8"/>
+</g><text x="34" y="385" fill="#d9c9ff" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">GEARRANK • ILLUSTRATION</text></svg>
