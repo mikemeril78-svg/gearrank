@@ -1,20 +1,11 @@
-# GearRank — version autonome
+# GearRank — version corrigée
 
-## Installation sur GitHub Pages
-1. Décompressez `GearRank-Ultime.zip`.
-2. Ouvrez le dépôt GitHub `mikemeril78-svg/gearrank`.
-3. Remplacez les anciens fichiers du site par le contenu de ce dossier.
-4. Importez aussi le dossier `assets` complet (il contient les 18 illustrations SVG et le favicon).
-5. Vérifiez que `index.html`, `style.css`, `app.js` et `assets/` sont à la racine du dépôt.
-6. Attendez la publication GitHub Pages puis actualisez le site.
+- Introduction réécrite, plus éditoriale et moins publicitaire.
+- FAQ interactive avec trois questions/réponses pour chacune des cinq catégories.
+- 18 illustrations SVG locales dans `assets/` et une image de secours intégrée si un fichier manque.
+- Catalogue, recherche, filtres, tri et comparateur.
+- Liens vers les pages produit dédiées lorsqu'une URL directe est connue ; les liens restants peuvent mener à la page catégorie officielle, à vérifier avant publication.
+- Prix indicatifs, non vérifiés en temps réel ; aucun lien affilié actif.
 
-## Inclus
-- Catalogue de 18 périphériques et 5 catégories.
-- Recherche, filtres, tri et comparateur de 2 à 4 produits.
-- 18 illustrations SVG locales : aucune image distante requise, aucun chemin d'image manquant.
-- Mise en page responsive mobile / ordinateur.
-- Liens vers les sites officiels des marques.
-- Aucun lien affilié factice.
-
-## Transparence
-Les prix sont des repères indicatifs repris de la version de travail et ne sont pas vérifiés en temps réel. Vérifiez toujours le prix et la disponibilité auprès du vendeur. Les visuels sont des illustrations originales, pas des photos contractuelles des produits.
+## Installation
+Remplacer `index.html`, `app.js`, `style.css`, `README.md` et le dossier `assets/` à la racine du dépôt GitHub. Ne pas placer le tout dans un sous-dossier supplémentaire.

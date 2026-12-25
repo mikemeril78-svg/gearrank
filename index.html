@@ -1,83 +1,13 @@
 <!doctype html>
-<html lang="fr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11111b">
-  <meta name="description" content="GearRank — compare les périphériques gaming et trouve ton prochain setup.">
-  <title>GearRank — Le bon gear, le bon choix</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
-</head>
-<body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="GearRank, accueil"><span class="brand-mark">G<span>R</span></span><span>GEAR<span class="brand-light">RANK</span></span></a>
-    <nav><a href="#catalogue">Catalogue</a><a href="#methode">Notre méthode</a></nav>
-    <a class="header-compare" href="#comparateur">Comparateur <span id="header-count">0</span></a>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="pulse"></span> LE MATÉRIEL, SANS LE BROUILLARD</p>
-        <h1>Le bon <span>gear.</span><br>Le bon choix.</h1>
-        <p class="hero-text">Des périphériques gaming à découvrir, comparer et choisir selon ton style de jeu. Simplement.</p>
-        <div class="hero-actions"><a class="btn primary" href="#catalogue">Explorer le catalogue <span>↘</span></a><a class="text-link" href="#methode">Comment ça marche ?</a></div>
-        <div class="hero-note"><span class="note-icon">✦</span> Comparaison claire · Sélection gaming · Liens officiels</div>
-      </div>
-      <div class="hero-visual" aria-label="Illustration décorative d'un setup gaming">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="hero-device monitor"><div class="screen-glow"><span>GEAR<br><b>RANK</b></span></div><div class="stand"></div></div>
-        <div class="hero-device mouse"><div class="mouse-line"></div></div>
-        <div class="hero-device keyboard"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="visual-caption">YOUR NEXT<br><b>UPGRADE</b><span>01 / 05</span></div>
-      </div>
-    </section>
-
-    <section class="stats" aria-label="En bref">
-      <div><strong>18</strong><span>produits sélectionnés</span></div><div><strong>05</strong><span>catégories</span></div><div><strong>0</strong><span>faux lien affilié</span></div>
-      <p>Un catalogue indépendant, pensé pour les joueurs.</p>
-    </section>
-
-    <section class="catalogue section" id="catalogue">
-      <div class="section-heading"><div><p class="eyebrow">01 — LA SÉLECTION</p><h2>Trouve ton <span>équipement.</span></h2></div><p>Parcours les catégories, filtre les produits et garde tes favoris pour les comparer.</p></div>
-      <div class="toolbar">
-        <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Rechercher une souris, un clavier..." aria-label="Rechercher un produit"><kbd>⌘ K</kbd></label>
-        <label class="sort-wrap"><span>Trier :</span><select id="sort" aria-label="Trier les produits"><option value="featured">Sélection</option><option value="low">Prix croissant</option><option value="high">Prix décroissant</option><option value="name">Nom A–Z</option></select></label>
-      </div>
-      <div class="filters" id="filters" aria-label="Filtrer par catégorie">
-        <button class="filter active" data-cat="Tous">Tout voir <span>18</span></button>
-        <button class="filter" data-cat="Souris">Souris</button><button class="filter" data-cat="Clavier">Claviers</button><button class="filter" data-cat="Écran">Écrans</button><button class="filter" data-cat="Casque">Casques</button><button class="filter" data-cat="Tapis">Tapis</button>
-      </div>
-      <div class="results-line"><span id="count">18 produits</span><span>PRIX INDICATIFS · À VÉRIFIER CHEZ LE VENDEUR</span></div>
-      <div class="products-grid" id="products"></div>
-      <div class="empty-state" id="empty" hidden><span>⌕</span><h3>Aucun résultat</h3><p>Essaie un autre terme ou une autre catégorie.</p><button class="btn secondary" id="reset">Réinitialiser</button></div>
-    </section>
-
-    <section class="compare-section section" id="comparateur">
-      <div class="compare-panel">
-        <div><p class="eyebrow">02 — FACE À FACE</p><h2>Compare avant<br>de <span>choisir.</span></h2><p class="compare-description">Ajoute jusqu’à quatre produits pour afficher leurs caractéristiques côte à côte.</p></div>
-        <div class="compare-side"><div class="compare-count"><strong id="compare-number">0</strong><span>/ 4 produits</span></div><p id="compare-hint">Sélectionne au moins deux produits dans le catalogue.</p><div class="compare-actions"><button class="btn primary" id="comparebtn" disabled>Ouvrir le comparateur ↗</button><button class="clear-btn" id="clear">Tout retirer</button></div></div>
-      </div>
-    </section>
-
-    <section class="method section" id="methode">
-      <div class="section-heading"><div><p class="eyebrow">03 — TRANSPARENCE</p><h2>Simple, lisible, <span>honnête.</span></h2></div><p>Le but n’est pas de te vendre un produit à tout prix : c’est de t’aider à faire un choix éclairé.</p></div>
-      <div class="method-grid">
-        <article><span>01</span><h3>Des repères</h3><p>Une sélection de périphériques connus, classés par catégorie pour t'aider à t'y retrouver.</p></article>
-        <article><span>02</span><h3>Des prix à vérifier</h3><p>Les montants affichés sont indicatifs et ne sont pas des prix marchands vérifiés en temps réel.</p></article>
-        <article><span>03</span><h3>Des liens officiels</h3><p>Chaque fiche renvoie vers le site de la marque. Aucun lien affilié n'est activé actuellement.</p></article>
-      </div>
-    </section>
-  </main>
-  <footer><a class="brand" href="#"><span class="brand-mark">G<span>R</span></span><span>GEAR<span class="brand-light">RANK</span></span></a><p>Un projet indépendant créé par <strong>Mike</strong>.</p><span>© <span id="year"></span> GearRank · Fait pour les joueurs.</span></footer>
-
-  <dialog id="compareDialog" class="dialog">
-    <div class="dialog-head"><div><p class="eyebrow">GEARRANK / COMPARATEUR</p><h2>Le face-à-face.</h2></div><button id="closeDialog" class="close-dialog" aria-label="Fermer">×</button></div>
-    <div id="comparecontent" class="compare-content"></div>
-    <p class="dialog-foot">Les prix sont des repères indicatifs : vérifie toujours le montant et la disponibilité sur le site du vendeur.</p>
-  </dialog>
-</body>
-</html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101018"><meta name="description" content="GearRank : des repères clairs pour choisir ses périphériques gaming.">
+<title>GearRank — Choisir son équipement, sans bruit</title><link rel="icon" href="./assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css"><script src="./app.js" defer></script></head>
+<body><header class="topbar"><a class="brand" href="#">GEAR<span>RANK</span></a><nav><a href="#catalogue">Catalogue</a><a href="#faq">FAQ</a><a href="#methode">Méthode</a></nav><a class="nav-compare" href="#comparateur">Comparateur <b id="header-count">0</b></a></header>
+<main><section class="hero"><div><p class="eyebrow">GUIDE INDÉPENDANT · PÉRIPHÉRIQUES GAMING</p><h1>Choisir son équipement<br><em>sans bruit.</em></h1><p class="intro">Des fiches synthétiques, des critères compréhensibles et des comparaisons utiles. GearRank rassemble des périphériques connus pour t'aider à identifier ce qui correspond à tes usages — sans transformer chaque achat en compétition de chiffres.</p><div class="hero-actions"><a class="button" href="#catalogue">Voir la sélection <span>↘</span></a><a class="quiet-link" href="#methode">Notre méthode</a></div><p class="hero-caption">Une sélection éditoriale. Pas un classement sponsorisé.</p></div><div class="hero-art"><div class="art-orbit"></div><div class="art-card"><span>GEARRANK / FIELD NOTES</span><strong>01—05</strong><small>CHOISIR<br>AVEC REPÈRES</small></div><div class="art-line"></div></div></section>
+<section class="stats"><div><b>18</b><span>produits listés</span></div><div><b>5</b><span>catégories</span></div><div><b>0</b><span>lien affilié activé</span></div><p>Prix indicatifs : à vérifier avant achat.</p></section>
+<section id="catalogue" class="section"><div class="section-head"><div><p class="eyebrow">01 / CATALOGUE</p><h2>Explorer la sélection</h2></div><p>Filtre les produits, recherche un modèle ou prépare une comparaison.</p></div><div class="toolbar"><input id="search" type="search" placeholder="Rechercher un produit…" aria-label="Rechercher"><select id="sort" aria-label="Trier"><option value="featured">Sélection</option><option value="low">Prix croissant</option><option value="high">Prix décroissant</option><option value="name">Nom A–Z</option></select></div><div class="filters" id="filters"><button class="active" data-cat="Tous">Tout voir</button><button data-cat="Souris">Souris</button><button data-cat="Clavier">Claviers</button><button data-cat="Écran">Écrans</button><button data-cat="Casque">Casques</button><button data-cat="Tapis">Tapis</button></div><p class="count" id="count">Chargement…</p><div id="products" class="grid"></div><p id="empty" class="empty" hidden>Aucun produit ne correspond à cette recherche.</p></section>
+<section id="comparateur" class="section compare"><div><p class="eyebrow">02 / COMPARATEUR</p><h2>Mettre les modèles<br>face à face.</h2><p>Choisis jusqu'à quatre produits dans le catalogue.</p></div><div><b class="big-count" id="compare-number">0 / 4</b><p id="compare-hint">Sélectionne au moins deux produits.</p><button id="comparebtn" class="button" disabled>Comparer la sélection</button> <button id="clear" class="clear">Effacer</button></div></section>
+<section id="faq" class="section faq-section"><div class="section-head"><div><p class="eyebrow">03 / QUESTIONS FRÉQUENTES</p><h2>La FAQ, catégorie par catégorie</h2></div><p>Des réponses courtes aux questions qui reviennent au moment de choisir.</p></div><div class="faq-tabs" id="faq-tabs"><button class="active" data-faq="Souris">Souris</button><button data-faq="Clavier">Claviers</button><button data-faq="Écran">Écrans</button><button data-faq="Casque">Casques</button><button data-faq="Tapis">Tapis</button></div><div id="faq-content" class="faq-list"></div></section>
+<section id="methode" class="section method"><p class="eyebrow">04 / TRANSPARENCE</p><h2>Ce que GearRank fait — et ne fait pas.</h2><div class="method-grid"><article><b>Repères, pas verdicts</b><p>Une fiche aide à comprendre un produit ; elle ne remplace pas un test adapté à tes besoins.</p></article><article><b>Prix non garantis</b><p>Les montants sont des repères indicatifs et peuvent changer selon le vendeur et la date.</p></article><article><b>Liens produit</b><p>Les liens ouvrent une page dédiée au modèle quand une URL directe est disponible. Aucun lien affilié n'est activé.</p></article></div></section></main>
+<footer><a class="brand" href="#">GEAR<span>RANK</span></a><p>Projet indépendant créé par Mike.</p><small>© <span id="year"></span> GearRank</small></footer>
+<dialog id="compareDialog"><div class="dialog-head"><h2>Comparaison</h2><button id="closeDialog" aria-label="Fermer">×</button></div><div id="comparecontent"></div></dialog></body></html>

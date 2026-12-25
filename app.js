@@ -1,91 +1,28 @@
-const PRODUCTS = [{"id": 1, "name": "Logitech G502 HERO", "cat": "Souris", "price": 39.99, "brand": "Logitech", "desc": "Souris filaire polyvalente avec capteur HERO et boutons programmables.", "tag": "Polyvalente", "url": "https://www.logitechg.com/"}, {"id": 2, "name": "Logitech PRO X SUPERLIGHT 2", "cat": "Souris", "price": 159.99, "brand": "Logitech", "desc": "Souris sans fil légère pensée pour le jeu compétitif.", "tag": "Compétition", "url": "https://www.logitechg.com/"}, {"id": 3, "name": "Razer Viper V3 Pro", "cat": "Souris", "price": 146.99, "brand": "Razer", "desc": "Souris sans fil orientée performance et précision.", "tag": "Esport", "url": "https://www.razer.com/"}, {"id": 4, "name": "Razer DeathAdder V3", "cat": "Souris", "price": 69.99, "brand": "Razer", "desc": "Forme ergonomique pour une prise en main classique.", "tag": "Ergonomie", "url": "https://www.razer.com/"}, {"id": 5, "name": "SteelSeries Aerox 3", "cat": "Souris", "price": 59.99, "brand": "SteelSeries", "desc": "Souris légère avec coque ajourée et éclairage RGB.", "tag": "Légèreté", "url": "https://steelseries.com/"}, {"id": 6, "name": "Razer Huntsman V3 Pro TKL", "cat": "Clavier", "price": 249.99, "brand": "Razer", "desc": "Clavier compact avec switches analogiques réglables.", "tag": "Premium", "url": "https://www.razer.com/"}, {"id": 7, "name": "SteelSeries Apex Pro TKL Gen 3", "cat": "Clavier", "price": 199.99, "brand": "SteelSeries", "desc": "Clavier compact avec réglage de l’activation des touches.", "tag": "Réglable", "url": "https://steelseries.com/"}, {"id": 8, "name": "Corsair K70 CORE", "cat": "Clavier", "price": 99.99, "brand": "Corsair", "desc": "Clavier mécanique avec commandes multimédias pratiques.", "tag": "Mécanique", "url": "https://www.corsair.com/"}, {"id": 9, "name": "Logitech G413 SE", "cat": "Clavier", "price": 79.99, "brand": "Logitech", "desc": "Clavier mécanique au design sobre et robuste.", "tag": "Sobre", "url": "https://www.logitechg.com/"}, {"id": 10, "name": "ASUS ROG Azoth", "cat": "Clavier", "price": 289.99, "brand": "ASUS", "desc": "Clavier compact haut de gamme avec écran OLED.", "tag": "Enthousiaste", "url": "https://rog.asus.com/"}, {"id": 11, "name": "ZOWIE XL2546K", "cat": "Écran", "price": 511.2, "brand": "BenQ ZOWIE", "desc": "Écran esports conçu pour privilégier la lisibilité en mouvement.", "tag": "Esport", "url": "https://zowie.benq.com/"}, {"id": 12, "name": "ASUS TUF Gaming VG249Q1A", "cat": "Écran", "price": 169.99, "brand": "ASUS", "desc": "Écran gaming Full HD avec fréquence élevée.", "tag": "Accessible", "url": "https://www.asus.com/"}, {"id": 13, "name": "LG UltraGear 27GP850", "cat": "Écran", "price": 299.99, "brand": "LG", "desc": "Écran 27 pouces QHD orienté jeu et polyvalence.", "tag": "QHD", "url": "https://www.lg.com/"}, {"id": 14, "name": "Razer BlackShark V2 Pro", "cat": "Casque", "price": 183.99, "brand": "Razer", "desc": "Casque sans fil gaming avec microphone selon version.", "tag": "Sans fil", "url": "https://www.razer.com/"}, {"id": 15, "name": "Logitech G435", "cat": "Casque", "price": 59.99, "brand": "Logitech", "desc": "Casque sans fil léger pour jeu et usage quotidien.", "tag": "Léger", "url": "https://www.logitechg.com/"}, {"id": 16, "name": "SteelSeries Arctis Nova 7", "cat": "Casque", "price": 149.99, "brand": "SteelSeries", "desc": "Casque sans fil polyvalent avec connexions multiples selon version.", "tag": "Polyvalent", "url": "https://steelseries.com/"}, {"id": 17, "name": "Corsair MM100", "cat": "Tapis", "price": 10.99, "brand": "Corsair", "desc": "Tapis de souris en tissu au format classique.", "tag": "Essentiel", "url": "https://www.corsair.com/"}, {"id": 18, "name": "Razer Gigantus V2", "cat": "Tapis", "price": 24.99, "brand": "Razer", "desc": "Tapis souple en tissu, disponible en plusieurs tailles.", "tag": "Contrôle", "url": "https://www.razer.com/"}];
-const $ = (selector) => document.querySelector(selector);
-const money = (amount) => new Intl.NumberFormat("fr-FR", {style:"currency", currency:"EUR"}).format(amount);
-let category = "Tous";
-const selected = new Set();
-
-function visibleProducts() {
-  const query = $("#search").value.trim().toLocaleLowerCase("fr");
-  const items = PRODUCTS.filter(p =>
-    (category === "Tous" || p.cat === category) &&
-    [p.name,p.brand,p.cat,p.desc,p.tag].join(" ").toLocaleLowerCase("fr").includes(query)
-  );
-  const sort = $("#sort").value;
-  if (sort === "low") items.sort((a,b)=>a.price-b.price);
-  if (sort === "high") items.sort((a,b)=>b.price-a.price);
-  if (sort === "name") items.sort((a,b)=>a.name.localeCompare(b.name,"fr"));
-  return items;
+const PRODUCTS = [{"id": 1, "name": "Logitech G502 HERO", "cat": "Souris", "brand": "Logitech", "tag": "Polyvalente", "desc": "Souris filaire avec capteur HERO et boutons programmables.", "price": 39.99, "url": "https://www.logitechg.com/fr-fr/shop/p/g502-hero-gaming-mouse.910-005471"}, {"id": 2, "name": "Logitech PRO X SUPERLIGHT 2", "cat": "Souris", "brand": "Logitech", "tag": "Compétition", "desc": "Souris sans fil légère conçue pour le jeu compétitif.", "price": 159.99, "url": "https://www.logitechg.com/fr-fr/shop/p/pro-x2-superlight-wireless-mouse.910-005943"}, {"id": 3, "name": "Razer Viper V3 Pro", "cat": "Souris", "brand": "Razer", "tag": "Esport", "desc": "Souris sans fil orientée performance et précision.", "price": 146.99, "url": "https://www.razer.com/fr-fr/gaming-mice/razer-viper-v3-pro"}, {"id": 4, "name": "Razer DeathAdder V3", "cat": "Souris", "brand": "Razer", "tag": "Ergonomie", "desc": "Souris ergonomique pour une prise en main classique.", "price": 69.99, "url": "https://www.razer.com/fr-fr/gaming-mice/razer-deathadder-v3"}, {"id": 5, "name": "SteelSeries Aerox 3", "cat": "Souris", "brand": "SteelSeries", "tag": "Légèreté", "desc": "Souris légère avec coque ajourée.", "price": 59.99, "url": "https://steelseries.com/gaming-mice/aerox-3"}, {"id": 6, "name": "Razer Huntsman V3 Pro TKL", "cat": "Clavier", "brand": "Razer", "tag": "Premium", "desc": "Clavier compact avec switches analogiques réglables.", "price": 249.99, "url": "https://www.razer.com/fr-fr/gaming-keyboards/razer-huntsman-v3-pro-tenkeyless"}, {"id": 7, "name": "SteelSeries Apex Pro TKL Gen 3", "cat": "Clavier", "brand": "SteelSeries", "tag": "Réglable", "desc": "Clavier compact avec activation des touches réglable.", "price": 199.99, "url": "https://steelseries.com/gaming-keyboards/apex-pro-tkl-gen-3"}, {"id": 8, "name": "Corsair K70 CORE", "cat": "Clavier", "brand": "Corsair", "tag": "Mécanique", "desc": "Clavier mécanique avec commandes multimédias.", "price": 99.99, "url": "https://www.corsair.com/fr/fr/p/keyboards/ch-910971e-fr/k70-core-rgb-mechanical-gaming-keyboard"}, {"id": 9, "name": "Logitech G413 SE", "cat": "Clavier", "brand": "Logitech", "tag": "Sobre", "desc": "Clavier mécanique au design sobre.", "price": 79.99, "url": "https://www.logitechg.com/fr-fr/products/gaming-keyboards/g413-se-mechanical-gaming-keyboard.html"}, {"id": 10, "name": "ASUS ROG Azoth", "cat": "Clavier", "brand": "ASUS", "tag": "Enthousiaste", "desc": "Clavier compact haut de gamme avec écran OLED.", "price": 289.99, "url": "https://rog.asus.com/fr/keyboards/keyboards/compact/rog-azoth-model/"}, {"id": 11, "name": "ZOWIE XL2546K", "cat": "Écran", "brand": "BenQ ZOWIE", "tag": "Esport", "desc": "Écran esports Full HD 240 Hz avec DyAc+.", "price": 511.2, "url": "https://zowie.benq.eu/fr-fr/monitor/xl2546k.html"}, {"id": 12, "name": "ASUS TUF Gaming VG249Q1A", "cat": "Écran", "brand": "ASUS", "tag": "Accessible", "desc": "Écran gaming Full HD IPS jusqu'à 165 Hz.", "price": 169.99, "url": "https://www.asus.com/fr/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg249q1a/"}, {"id": 13, "name": "LG UltraGear 27GP850", "cat": "Écran", "brand": "LG", "tag": "QHD", "desc": "Écran 27 pouces QHD orienté jeu et polyvalence.", "price": 299.99, "url": "https://www.lg.com/fr/moniteurs/lg-27gp850-b"}, {"id": 14, "name": "Razer BlackShark V2 Pro", "cat": "Casque", "brand": "Razer", "tag": "Sans fil", "desc": "Casque gaming sans fil avec microphone.", "price": 183.99, "url": "https://www.razer.com/fr-fr/gaming-headsets/razer-blackshark-v2-pro"}, {"id": 15, "name": "Logitech G435", "cat": "Casque", "brand": "Logitech", "tag": "Léger", "desc": "Casque sans fil léger pour jeu et usage quotidien.", "price": 59.99, "url": "https://www.logitechg.com/fr-fr/products/gaming-audio/g435-wireless-bluetooth-gaming-headset.html"}, {"id": 16, "name": "SteelSeries Arctis Nova 7", "cat": "Casque", "brand": "SteelSeries", "tag": "Polyvalent", "desc": "Casque sans fil polyvalent avec connexions multiples.", "price": 149.99, "url": "https://steelseries.com/gaming-headsets/arctis-nova-7"}, {"id": 17, "name": "Corsair MM100", "cat": "Tapis", "brand": "Corsair", "tag": "Essentiel", "desc": "Tapis de souris en tissu au format classique.", "price": 10.99, "url": "https://www.corsair.com/fr/fr/c/gaming-gear/mousepads"}, {"id": 18, "name": "Razer Gigantus V2", "cat": "Tapis", "brand": "Razer", "tag": "Contrôle", "desc": "Tapis souple en tissu, disponible en plusieurs tailles.", "price": 24.99, "url": "https://www.razer.com/fr-fr/gaming-mouse-mats/razer-gigantus-v2"}];
+const FAQ = {
+"Souris":[["Quelle forme choisir ?","Une forme symétrique est souvent plus facile à prendre en main des deux côtés ; une forme ergonomique est dessinée pour une main précise. Le confort réel dépend de ta prise en main."],["Le poids est-il le seul critère important ?","Non. La forme, les patins, le capteur, la connexion et la qualité des clics comptent aussi."],["Filaire ou sans fil ?","Les modèles sans fil récents peuvent être très réactifs. Le fil évite simplement la recharge et la batterie."]],
+"Clavier":[["TKL ou format complet ?","Un TKL retire le pavé numérique et libère de la place sur le bureau. Le format complet conserve toutes les touches."],["Mécanique ou membrane ?","Les claviers mécaniques utilisent des interrupteurs individuels ; la membrane repose sur une couche souple. Le ressenti dépend surtout du modèle et des switches."],["Les switches sont-ils interchangeables ?","Pas toujours. Vérifie la compatibilité hot-swap dans la fiche technique avant de compter sur cette possibilité."]],
+"Écran":[["Quelle fréquence choisir ?","Une fréquence plus élevée peut rendre le mouvement plus fluide, si le PC peut produire suffisamment d'images par seconde."],["Full HD ou QHD ?","Le Full HD demande moins de puissance graphique. Le QHD offre plus de définition, notamment sur les écrans de 27 pouces."],["IPS ou TN ?","L'IPS offre généralement de meilleurs angles de vision et couleurs ; le TN peut être choisi pour certaines caractéristiques de réactivité. Vérifie les mesures du modèle précis."]],
+"Casque":[["Filaire ou sans fil ?","Le fil évite la recharge. Le sans-fil apporte plus de liberté, mais il faut regarder l'autonomie, la latence et la compatibilité."],["Le micro est-il important ?","Si tu joues en équipe ou fais des appels, regarde les tests du micro séparément de la qualité audio."],["Le surround virtuel est-il indispensable ?","Non. Il dépend des préférences et du jeu. Un bon rendu stéréo peut déjà convenir à beaucoup d'usages."]],
+"Tapis":[["Tissu ou surface rigide ?","Le tissu donne souvent une sensation plus contrôlée ; une surface rigide peut glisser davantage. Les sensations varient selon les modèles."],["Quelle taille choisir ?","Pense à l'espace disponible et à l'amplitude habituelle de tes mouvements, sans te baser uniquement sur les dimensions annoncées."],["Comment l'entretenir ?","Suis les consignes du fabricant. Évite les produits agressifs et laisse sécher complètement avant de le réutiliser."]]
+};
+const $=s=>document.querySelector(s); const money=n=>new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR"}).format(n);
+let category="Tous"; const selected=new Set();
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function render(){
+ let q=$("#search").value.trim().toLocaleLowerCase("fr");
+ let items=PRODUCTS.filter(p=>(category==="Tous"||p.cat===category)&&[p.name,p.brand,p.cat,p.desc,p.tag].join(" ").toLocaleLowerCase("fr").includes(q));
+ const sort=$("#sort").value;if(sort==="low")items.sort((a,b)=>a.price-b.price);if(sort==="high")items.sort((a,b)=>b.price-a.price);if(sort==="name")items.sort((a,b)=>a.name.localeCompare(b.name,"fr"));
+ $("#count").textContent=items.length+" produit"+(items.length>1?"s":"");$("#empty").hidden=items.length!==0;
+ $("#products").innerHTML=items.map(p=>`<article class="product"><div class="visual"><img src="./assets/${p.id}.svg" alt="Illustration de ${esc(p.name)}" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22300%22 viewBox=%220 0 600 300%22%3E%3Crect width=%22600%22 height=%22300%22 fill=%22%231b1d29%22/%3E%3Ctext x=%22300%22 y=%22155%22 text-anchor=%22middle%22 fill=%22%23c4b5fd%22 font-size=%2224%22 font-family=%22Arial%22%3EGEARRANK%3C/text%3E%3C/svg%3E'"><span>${esc(p.tag)}</span></div><div class="product-body"><small>${esc(p.cat)} · ${esc(p.brand)}</small><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><b>${money(p.price)}</b><small class="indicative">Prix indicatif</small><div class="actions"><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Voir le modèle ↗</a><button data-pick="${p.id}">${selected.has(p.id)?"Retirer":"Comparer +"}</button></div></div></article>`).join("");
+ updateCompare();
 }
-
-function render() {
-  const items = visibleProducts();
-  $("#count").textContent = `${items.length} produit${items.length>1?"s":""}`;
-  $("#empty").hidden = items.length !== 0;
-  $("#products").innerHTML = items.map(p => {
-    const isSelected = selected.has(p.id);
-    return `<article class="card">
-      <div class="card-visual">
-        <img class="product-art" src="assets/${p.id}.svg" alt="Illustration de ${escapeHTML(p.name)}" loading="lazy" width="300" height="300">
-        <span class="tag">${escapeHTML(p.tag)}</span>
-        <button class="pick ${isSelected?"selected":""}" data-pick="${p.id}" aria-pressed="${isSelected}">${isSelected?"✓ Ajouté":"+ Comparer"}</button>
-      </div>
-      <div class="card-body">
-        <div class="meta"><span>${escapeHTML(p.cat)}</span><span>${escapeHTML(p.brand)}</span></div>
-        <h3>${escapeHTML(p.name)}</h3><p>${escapeHTML(p.desc)}</p>
-        <div class="price">${money(p.price)} <small>· indicatif</small></div>
-        <div class="card-actions"><a href="${p.url}" target="_blank" rel="noopener noreferrer">Site officiel ↗</a><button data-pick="${p.id}">${isSelected?"Retirer":"Ajouter au comparateur"}</button></div>
-      </div>
-    </article>`;
-  }).join("");
-  updateCompare();
-}
-function escapeHTML(value) {
-  return String(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
-}
-function updateCompare() {
-  const count = selected.size;
-  $("#compare-number").textContent = count;
-  $("#header-count").textContent = count;
-  $("#comparebtn").disabled = count < 2;
-  $("#compare-hint").textContent = count === 0 ? "Sélectionne au moins deux produits dans le catalogue." : count === 1 ? "Encore un produit pour lancer la comparaison." : "Ta sélection est prête : compare les caractéristiques côte à côte.";
-}
-function toggleProduct(id) {
-  if (selected.has(id)) selected.delete(id);
-  else if (selected.size < 4) selected.add(id);
-  render();
-}
-$("#products").addEventListener("click", event => {
-  const button = event.target.closest("[data-pick]");
-  if (button) toggleProduct(Number(button.dataset.pick));
-});
-$("#filters").addEventListener("click", event => {
-  const button = event.target.closest("[data-cat]");
-  if (!button) return;
-  category = button.dataset.cat;
-  document.querySelectorAll(".filter").forEach(item => item.classList.toggle("active", item === button));
-  render();
-});
-$("#search").addEventListener("input", render);
-$("#sort").addEventListener("change", render);
-$("#clear").addEventListener("click", () => { selected.clear(); render(); });
-$("#reset").addEventListener("click", () => {
-  $("#search").value = ""; category = "Tous"; $("#sort").value = "featured";
-  document.querySelectorAll(".filter").forEach(item => item.classList.toggle("active", item.dataset.cat === "Tous"));
-  render();
-});
-$("#comparebtn").addEventListener("click", () => {
-  const chosen = PRODUCTS.filter(p => selected.has(p.id));
-  const rows = [
-    ["Catégorie", p=>p.cat],["Marque",p=>p.brand],["Prix indicatif",p=>money(p.price)],
-    ["Profil",p=>p.tag],["Description",p=>p.desc]
-  ];
-  $("#comparecontent").innerHTML = `<table class="compare-table"><thead><tr><th>Caractéristique</th>${chosen.map(p=>`<th>${escapeHTML(p.name)}</th>`).join("")}</tr></thead><tbody>${rows.map(([label,fn])=>`<tr><th>${label}</th>${chosen.map(p=>`<td>${escapeHTML(fn(p))}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
-  $("#compareDialog").showModal();
-});
-$("#closeDialog").addEventListener("click", () => $("#compareDialog").close());
-$("#compareDialog").addEventListener("click", event => { if (event.target === $("#compareDialog")) $("#compareDialog").close(); });
-document.addEventListener("keydown", event => {
-  if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") { event.preventDefault(); $("#search").focus(); }
-});
-$("#year").textContent = new Date().getFullYear();
-render();
+function updateCompare(){let n=selected.size;$("#compare-number").textContent=n+" / 4";$("#header-count").textContent=n;$("#comparebtn").disabled=n<2;$("#compare-hint").textContent=n<2?"Sélectionne au moins deux produits.":"Ta sélection est prête.";}
+$("#products").addEventListener("click",e=>{let b=e.target.closest("[data-pick]");if(!b)return;let id=Number(b.dataset.pick);if(selected.has(id))selected.delete(id);else if(selected.size<4)selected.add(id);render();});
+$("#filters").addEventListener("click",e=>{let b=e.target.closest("[data-cat]");if(!b)return;category=b.dataset.cat;document.querySelectorAll("[data-cat]").forEach(x=>x.classList.toggle("active",x===b));render();});
+$("#search").addEventListener("input",render);$("#sort").addEventListener("change",render);$("#clear").addEventListener("click",()=>{selected.clear();render();});
+$("#comparebtn").addEventListener("click",()=>{let chosen=PRODUCTS.filter(p=>selected.has(p.id));$("#comparecontent").innerHTML="<table><tr><th>Critère</th>"+chosen.map(p=>"<th>"+esc(p.name)+"</th>").join("")+"</tr>"+[["Catégorie",p=>p.cat],["Marque",p=>p.brand],["Prix indicatif",p=>money(p.price)],["Profil",p=>p.tag]].map(([k,f])=>"<tr><th>"+k+"</th>"+chosen.map(p=>"<td>"+esc(f(p))+"</td>").join("")+"</tr>").join("")+"</table>";$("#compareDialog").showModal();});
+$("#closeDialog").addEventListener("click",()=>$("#compareDialog").close());
+function showFAQ(cat){$("#faq-content").innerHTML=FAQ[cat].map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");}
+$("#faq-tabs").addEventListener("click",e=>{let b=e.target.closest("[data-faq]");if(!b)return;document.querySelectorAll("[data-faq]").forEach(x=>x.classList.toggle("active",x===b));showFAQ(b.dataset.faq);});
+showFAQ("Souris");$("#year").textContent=new Date().getFullYear();render();
