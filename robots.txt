@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Ajouter ici l URL absolue du sitemap après publication.
