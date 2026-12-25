@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meilleurs casques gaming – GearRank</title>
+  <meta name="description" content="Compare les casques gaming : SteelSeries Arctis Nova Pro Omni, Audeze Maxwell 2, Razer BlackShark V3 Pro et plus.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Gear<span>Rank</span></a>
+      <nav class="nav">
+        <a href="souris.html">Souris</a>
+        <a href="claviers.html">Claviers</a>
+        <a href="casques.html" class="active">Casques</a>
+        <a href="ecrans.html">Écrans</a>
+        <a href="tapis.html">Tapis</a>
+        <a href="compare.html">Comparer</a>
+      </nav>
+      <div class="search-box">
+        <input type="search" id="search-input" placeholder="Rechercher un casque..." aria-label="Rechercher">
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:40px;">
+    <div class="section-title">
+      <h2>Casques gaming</h2>
+      <p>Modèles sans-fil et multi-plateforme fréquemment cités</p>
+    </div>
+
+    <div class="disclosure">
+      Descriptions générales uniquement. Aucun avis ni mesure inventée. Emplacements affiliation prêts.
+    </div>
+
+    <div class="filters">
+      <button class="filter-chip active" data-filter-group="tier" data-filter="all">Tous</button>
+      <button class="filter-chip" data-filter-group="tier" data-filter="premium">Premium</button>
+      <button class="filter-chip" data-filter-group="tier" data-filter="milieu">Milieu de gamme</button>
+      <select id="filter-brand">
+        <option value="all">Toutes les marques</option>
+        <option value="SteelSeries">SteelSeries</option>
+        <option value="Audeze">Audeze</option>
+        <option value="Razer">Razer</option>
+        <option value="HyperX">HyperX</option>
+      </select>
+    </div>
+
+    <div class="product-grid" id="product-grid" data-category="casques"></div>
+  </main>
+
+  <div class="compare-bar" id="compare-bar">
+    <div class="compare-items" id="compare-items"></div>
+    <div style="display:flex;gap:10px;">
+      <button class="btn btn-sm" onclick="goToCompare()">Comparer</button>
+      <button class="btn btn-outline btn-sm" onclick="clearCompare()">Vider</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>GearRank</strong> – Comparateur indépendant</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
